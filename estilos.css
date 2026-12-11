@@ -717,6 +717,19 @@ h1 {
     font-size: .88rem; color: var(--tinta-suave);
 }
 .por-dia .resumen strong { color: var(--tinta); font-variant-numeric: tabular-nums; }
+.por-dia .proyeccion {
+    display: block;
+    padding: 4px 8px 0;
+    font-size: .88rem; color: var(--tinta-suave);
+    line-height: 1.45;
+}
+.por-dia .proyeccion strong { color: var(--tinta); font-variant-numeric: tabular-nums; }
+.por-dia .proyeccion small {
+    display: block;
+    margin-top: 4px;
+    font-size: .78rem; font-style: italic;
+    color: var(--tinta-tenue);
+}
 
 /* ---------- Pie ---------- */
 .pie {

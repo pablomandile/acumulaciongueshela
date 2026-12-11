@@ -164,7 +164,8 @@
 
     const diaSemana = new Intl.DateTimeFormat('es-AR', { weekday: 'long' });
     const diaMes = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'short' });
-    function pintarPorDia(porDia) {
+    const fechaLarga = new Intl.DateTimeFormat('es-AR', { day: 'numeric', month: 'long' });
+    function pintarPorDia(porDia, totalCiclo, meta) {
         const lista = $('#por-dia');
         if (!lista || !Array.isArray(porDia)) return;
         lista.replaceChildren();
@@ -219,6 +220,28 @@
         promedio.textContent = 'Promedio: ' + numero.format(Math.round(semana / 7)) + ' por día';
         resumen.append(total, promedio);
         lista.append(resumen);
+
+        // Proyección: cuántos días faltarían para la meta si se mantiene el
+        // promedio de los últimos 7 días. Es solo una estimación.
+        const porDiaPromedio = semana / 7;
+        if (meta && totalCiclo < meta && porDiaPromedio > 0) {
+            const dias = Math.ceil((meta - totalCiclo) / porDiaPromedio);
+            const llegada = new Date();
+            llegada.setDate(llegada.getDate() + dias);
+            const proyeccion = document.createElement('li');
+            proyeccion.className = 'proyeccion';
+            const fuerteDias = document.createElement('strong');
+            fuerteDias.textContent = dias === 1 ? '1 día' : numero.format(dias) + ' días';
+            proyeccion.append(
+                `Al ritmo actual, la meta de ${numero.format(meta)} se alcanzaría en aproximadamente `,
+                fuerteDias,
+                ` (cerca del ${fechaLarga.format(llegada)}).`
+            );
+            const aclaracion = document.createElement('small');
+            aclaracion.textContent = 'Es un valor aproximado: cambia según cuánto se recite cada día.';
+            proyeccion.append(aclaracion);
+            lista.append(proyeccion);
+        }
     }
 
     function pintar(estado, resaltar = null) {
@@ -247,7 +270,7 @@
             : `de ${numero.format(meta)} · ${porcentaje(estado.total, meta)}%`;
 
         pintarRecientes(estado.recientes, estado.ahora, resaltar);
-        pintarPorDia(estado.porDia);
+        pintarPorDia(estado.porDia, estado.total, meta);
     }
 
     function pintarPersonal(personal) {
