@@ -215,17 +215,17 @@ h1 {
     line-height: 1.45;
     color: var(--tinta);
 }
-/* Arriba el significado; debajo de la línea fina, la frase de transición y el mantra. */
+/* Arriba el significado y la frase de transición; debajo de la línea fina, el mantra. */
 .oracion p.significado {
     margin-bottom: 14px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--borde);
     font-size: clamp(1.2rem, 3.6vw, 1.45rem);
     line-height: 1.5;
     opacity: .9;
 }
 .oracion p.antes-mantra {
-    margin-bottom: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borde);
     font-style: italic;
     font-size: clamp(1rem, 3vw, 1.12rem);
     line-height: 1.5;
