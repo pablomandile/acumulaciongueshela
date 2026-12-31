@@ -1,4 +1,4 @@
-// Service worker de Acumulación de Refugio.
+// Service worker de Acumulación del mantra de Gueshela.
 // Subí VERSION cuando cambien íconos o manifest: activate borra las cachés viejas.
 const VERSION = 'refugio-v2';
 

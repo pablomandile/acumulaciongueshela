@@ -3,14 +3,29 @@
 // Si existe config.local.php (no se versiona), sus valores pisan a estos: sirve
 // para que en el servidor la base viva fuera de la carpeta pública.
 $config = [
-    'titulo'   => 'Acumulación de Refugio',
-    'mantra'   => 'Yo y todos los seres sintientes nos refugiamos en Buda, el Dharma y la Sangha hasta que alcancemos la iluminación.',
+    'titulo'   => 'Acumulación del mantra de Gueshela',
+    // Frase destacada que va entre el título y el mantra. Dejala vacía ('') para no mostrarla.
+    'destacado' => 'La Sangha de Perú te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
+
+    'mantra'   => 'OM AH GURU VAJRADHARA KALPABHADRA SAMUDRA SHRIBHADRA SARVA SIDHI HUM HUM',
+
+    // Significado del mantra: se muestra debajo, más chico. Cada salto de línea se respeta.
+    // Dejalo vacío ('') para no mostrarlo.
+    'significado' => "¡Oh, Guru Vajradhara, Kalpabhadra\n"
+                   . "Samudra Shribhadra, Kelsang Gyatso Gloria Excelente!\n"
+                   . "Sarva Sidhi Hum, por favor,\n"
+                   . "concédeme todos los logros, en particular el estado de la Unión de Heruka.",
     'dedicatoria' => 'Que por este mérito todos los seres alcancen la felicidad y sus causas, y se liberen del sufrimiento y sus causas.',
 
-    // Easter egg: se ve al tocar la tarjeta del total (no hay ningún botón que lo anuncie).
-    'cita' => 'Temeroso del samsara, he comprendido que las Tres Joyas poseen el poder completo para protegernos. La verdadera naturaleza de la práctica de refugio es, habiendo generado temor y fe, ampararnos con sinceridad en las Tres Joyas. Tú, Omnisciente Yhe Tsongkhapa, bien lo sabes.',
-    'cita_obra'  => 'El camino gozoso de buena fortuna',
-    'cita_autor' => 'Gueshe Kelsang Gyatso',
+    // Dorso de la tarjeta del total: se ve al tocarla (no hay ningún botón que lo anuncie).
+    // Un elemento por párrafo.
+    'cita' => [
+        'Deseamos convertirnos en un ser como él. "Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.',
+        'Mientras recitamos el mantra, nos conectamos con fe con nuestro Guía Espiritual, recordamos el significado del mantra y le rogamos por sus bendiciones, que son como un gancho compasivo. Al generar el anillo de la fe en nuestro corazón, el gancho nos llevará adonde queremos. De esta manera profundizamos nuestra conexión con nuestro Guía Espiritual.',
+    ],
+    // Si es una cita textual, obra y autor se muestran debajo. Vacíos ('') no se muestran.
+    'cita_obra'  => '',
+    'cita_autor' => '',
 
     // Meta de la acumulación (se muestra el anillo de progreso hacia este número).
     'meta' => 100000,

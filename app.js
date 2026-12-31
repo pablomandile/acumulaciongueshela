@@ -349,7 +349,7 @@
     async function ofrecer(cantidad, boton) {
         if (enviando) return false;
         if (!Number.isInteger(cantidad) || cantidad < 1) {
-            avisar('Ingresá cuántas veces recitaste la oración.', true);
+            avisar('Ingresá cuántas veces recitaste el mantra.', true);
             return false;
         }
         if (cantidad > CONFIG.maxPorOfrenda) {

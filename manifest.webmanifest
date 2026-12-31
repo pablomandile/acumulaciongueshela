@@ -1,7 +1,7 @@
 {
-    "name": "Acumulación de Refugio",
-    "short_name": "Refugio",
-    "description": "Contador colectivo y anónimo de la oración de refugio.",
+    "name": "Acumulación del mantra de Gueshela",
+    "short_name": "Acumulación Gueshela",
+    "description": "Contador colectivo y anónimo del mantra de Gueshela.",
     "id": "./",
     "start_url": "./",
     "scope": "./",

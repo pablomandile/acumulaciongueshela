@@ -3,6 +3,10 @@ declare(strict_types=1);
 $config = require __DIR__ . '/config.php';
 require __DIR__ . '/db.php';
 $e = fn (string $s): string => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
+// Pista de que una tarjeta gira al tocarla: dos flechitas en la esquina inferior derecha.
+$pistaGiro = '<svg class="pista-giro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    . '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/>'
+    . '<path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>';
 try {
     $app = ajustesApp(conectar($config['db']), $config);
 } catch (Throwable $err) {
@@ -17,13 +21,13 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $e($config['titulo']) ?></title>
-    <meta name="description" content="Tablero colectivo para sumar las recitaciones de la oración de refugio.">
+    <meta name="description" content="Tablero colectivo para sumar las recitaciones del mantra de Gueshela.">
     <meta name="theme-color" content="#f7f1ec" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1d1a27" media="(prefers-color-scheme: dark)">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="Refugio">
+    <meta name="apple-mobile-web-app-title" content="Acumulación Gueshela">
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" type="image/png" href="iconos/icono-192.png?v=1">
     <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png?v=1">
@@ -77,16 +81,19 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
         </svg>
         <p class="sobretitulo">Práctica colectiva · siempre anónima</p>
         <h1><?= $e($config['titulo']) ?></h1>
+        <?php if (($config['destacado'] ?? '') !== ''): ?>
+            <p class="destacado"><?= $e($config['destacado']) ?></p>
+        <?php endif; ?>
         <blockquote class="oracion">
             <p><?= $e($config['mantra']) ?></p>
+            <?php if (($config['significado'] ?? '') !== ''): ?>
+                <p class="significado"><?= nl2br($e($config['significado'])) ?></p>
+            <?php endif; ?>
         </blockquote>
         <details class="plan">
             <summary>¿Qué haremos?</summary>
             <ul>
-                <li>Haremos una ofrenda de la gran guía preliminar del refugio durante todo el 2027.</li>
-                <li>Hasta el 19/03 ofreceremos la acumulación de la oración del refugio a nuestro Guía Espiritual que hayamos acumulado entre todos.</li>
-                <li>La acumulación podés hacerla en el contexto de tu práctica formal, si tenés dudas podés conversar con tu maestro.</li>
-                <li>Si no tenés una práctica formal podés acumular la recitación de la oración del refugio.</li>
+                <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
                 <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
             </ul>
         </details>
@@ -123,9 +130,17 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
         </dl>
         </div>
         <figure class="cara cara-dorso cita" hidden>
-            <blockquote><p><?= $e($config['cita']) ?></p></blockquote>
-            <figcaption><cite><?= $e($config['cita_obra']) ?></cite><span><?= $e($config['cita_autor']) ?></span></figcaption>
+            <?php $textual = ($config['cita_obra'] ?? '') !== '' || ($config['cita_autor'] ?? '') !== ''; ?>
+            <blockquote<?= $textual ? ' class="textual"' : '' ?>>
+                <?php foreach ((array) $config['cita'] as $parrafo): ?>
+                    <p><?= $e($parrafo) ?></p>
+                <?php endforeach; ?>
+            </blockquote>
+            <?php if ($textual): ?>
+                <figcaption><cite><?= $e($config['cita_obra']) ?></cite><span><?= $e($config['cita_autor']) ?></span></figcaption>
+            <?php endif; ?>
         </figure>
+        <?= $pistaGiro ?>
     </section>
 
     <div class="columnas">
@@ -212,6 +227,7 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
                     <li class="vacio">Cargando…</li>
                 </ol>
             </div>
+            <?= $pistaGiro ?>
         </section>
     </div>
 
