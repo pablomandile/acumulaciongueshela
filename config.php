@@ -27,8 +27,7 @@ $config = [
     // Dorso de la tarjeta del total: se ve al tocarla (no hay ningún botón que lo anuncie).
     // Un elemento por párrafo.
     'cita' => [
-        '"Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.',
-        'Mientras recitamos el mantra, nos conectamos con fe con nuestro Guía Espiritual, recordamos el significado del mantra y le rogamos por sus bendiciones, que son como un gancho compasivo. Al generar el anillo de la fe en nuestro corazón, el gancho nos llevará adonde queremos. De esta manera profundizamos nuestra conexión con nuestro Guía Espiritual.',
+        'Sin paz interior, la paz externa es imposible.',
     ],
     // Si es una cita textual, obra y autor se muestran debajo. Vacíos ('') no se muestran.
     'cita_obra'  => '',
