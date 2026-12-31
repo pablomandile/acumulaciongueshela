@@ -79,7 +79,7 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <path d="M60 6 C73 22 73 47 60 63 C47 47 47 22 60 6Z" fill="url(#petalo-a)"/>
             <path d="M30 70 Q60 76 90 70" stroke="#c9b8ea" stroke-width="2" fill="none" stroke-linecap="round"/>
         </svg>
-        <p class="sobretitulo">Práctica colectiva · siempre anónima</p>
+        <p class="sobretitulo">Práctica colectiva · anónima</p>
         <h1><?= $e($config['titulo']) ?></h1>
         <?php if (($config['destacado'] ?? '') !== ''): ?>
             <p class="destacado"><?= $e($config['destacado']) ?></p>
