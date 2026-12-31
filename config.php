@@ -22,12 +22,12 @@ $config = [
 
     // Frase de transición entre el significado y el mantra. Vacía ('') no se muestra.
     'antes_del_mantra' => 'Nos concentramos en el significado de esta súplica y recitamos con fe el siguiente mantra tantas veces como deseemos.',
-    'dedicatoria' => 'Que por este mérito todos los seres alcancen la felicidad y sus causas, y se liberen del sufrimiento y sus causas.',
+    'dedicatoria' => 'Que por nuestra acumulación de méritos todos los seres alcancen la felicidad y sus causas, y se liberen del sufrimiento y de sus causas.',
 
     // Dorso de la tarjeta del total: se ve al tocarla (no hay ningún botón que lo anuncie).
     // Un elemento por párrafo.
     'cita' => [
-        'Deseamos convertirnos en un ser como él. "Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.',
+        '"Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.',
         'Mientras recitamos el mantra, nos conectamos con fe con nuestro Guía Espiritual, recordamos el significado del mantra y le rogamos por sus bendiciones, que son como un gancho compasivo. Al generar el anillo de la fe en nuestro corazón, el gancho nos llevará adonde queremos. De esta manera profundizamos nuestra conexión con nuestro Guía Espiritual.',
     ],
     // Si es una cita textual, obra y autor se muestran debajo. Vacíos ('') no se muestran.

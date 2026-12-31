@@ -102,6 +102,7 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <summary>¿Qué haremos?</summary>
             <ul>
                 <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
+                <li>Deseamos convertirnos en un ser como él.</li>
                 <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
             </ul>
         </details>
