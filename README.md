@@ -8,7 +8,7 @@ No hace falta crear una cuenta ni dar datos personales: se entra al enlace, se s
 
 - **Total compartido**: muestra lo acumulado entre todos, con un anillo de progreso hacia la meta, cuánto se sumó hoy, cuántas personas participan y una estimación de en cuántos días se llegaría a la meta al ritmo actual.
 - **Dos formas de sumar**:
-  - *Ya las conté*: se escribe la cantidad, o se usan los atajos +21, +108 y +1.080.
+  - *Ya las conté*: se escribe la cantidad, o se usan los atajos +7, +21 y +108.
   - *Contar ahora*: un botón grande funciona como mala. Cada toque cuenta una recitación, vibra al completar cada vuelta de 108 y, al terminar, el total se ofrece al contador común.
 - **Ofrendas recientes**: lista las últimas 6. Al tocar la tarjeta se da vuelta y muestra el acumulado de los últimos 7 días.
 - **Deshacer**: cada persona puede borrar lo que sumó desde su dispositivo durante los 30 minutos siguientes, por si se equivocó al tipear.

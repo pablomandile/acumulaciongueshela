@@ -186,9 +186,9 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
                         <input id="cantidad" type="number" inputmode="numeric" min="1" max="<?= (int) $config['max_por_ofrenda'] ?>" step="1" placeholder="Ej.: 108" required>
                     </label>
                     <div class="atajos" aria-label="Sumar rápido">
+                        <button type="button" data-sumar="7">+7</button>
                         <button type="button" data-sumar="21">+21</button>
                         <button type="button" data-sumar="108">+108</button>
-                        <button type="button" data-sumar="1080">+1.080</button>
                         <button type="button" data-limpiar>Borrar</button>
                     </div>
                     <button type="submit" class="boton-principal" id="ofrecer-cantidad">
