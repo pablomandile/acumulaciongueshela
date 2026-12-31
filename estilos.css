@@ -220,9 +220,9 @@ h1 {
     margin-bottom: 14px;
     padding-bottom: 12px;
     border-bottom: 1px solid var(--borde);
-    font-size: clamp(.98rem, 2.9vw, 1.12rem);
+    font-size: clamp(1.2rem, 3.6vw, 1.45rem);
     line-height: 1.5;
-    opacity: .78;
+    opacity: .9;
 }
 .oracion p.antes-mantra {
     margin-bottom: 10px;
