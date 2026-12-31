@@ -1,11 +1,11 @@
 // Service worker de Acumulación del mantra de Gueshela.
 // Subí VERSION cuando cambien íconos o manifest: activate borra las cachés viejas.
-const VERSION = 'refugio-v2';
+const VERSION = 'gueshela-v1';
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
         caches.open(VERSION)
-            .then((c) => c.addAll(['./', 'manifest.webmanifest', 'iconos/icono-192.png?v=1']))
+            .then((c) => c.addAll(['./', 'manifest.webmanifest', 'iconos/icono-192.png?v=2']))
             .catch(() => {})
     );
     self.skipWaiting();

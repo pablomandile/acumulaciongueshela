@@ -29,8 +29,8 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Acumulación Gueshela">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="icon" type="image/png" href="iconos/icono-192.png?v=1">
-    <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png?v=1">
+    <link rel="icon" type="image/png" href="iconos/icono-192.png?v=2">
+    <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png?v=2">
     <script>
         // Chrome avisa que la app se puede instalar apenas carga la página,
         // antes que app.js: el aviso se guarda acá para que el botón lo use después.
@@ -244,7 +244,7 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
 <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 
 <dialog id="instructivo" class="instructivo" aria-labelledby="instructivo-titulo">
-    <img src="iconos/icono-192.png?v=1" alt="" width="72" height="72">
+    <img src="iconos/icono-192.png?v=2" alt="" width="72" height="72">
     <h2 id="instructivo-titulo">Instalar en tu dispositivo</h2>
     <p id="instructivo-texto"></p>
     <form method="dialog"><button class="boton-principal"><span>Entendido</span></button></form>
