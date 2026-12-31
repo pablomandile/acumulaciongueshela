@@ -88,6 +88,9 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <?php if (($config['significado'] ?? '') !== ''): ?>
                 <p class="significado"><?= nl2br($e($config['significado'])) ?></p>
             <?php endif; ?>
+            <?php if (($config['antes_del_mantra'] ?? '') !== ''): ?>
+                <p class="antes-mantra"><?= $e($config['antes_del_mantra']) ?></p>
+            <?php endif; ?>
             <p class="mantra"><?= $e($config['mantra']) ?></p>
         </blockquote>
         <details class="plan">

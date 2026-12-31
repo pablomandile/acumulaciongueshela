@@ -204,7 +204,7 @@ h1 {
     line-height: 1.45;
     color: var(--tinta);
 }
-/* El significado va arriba y el mantra debajo, separados por una línea fina. */
+/* Arriba el significado; debajo de la línea fina, la frase de transición y el mantra. */
 .oracion p.significado {
     margin-bottom: 14px;
     padding-bottom: 12px;
@@ -212,6 +212,13 @@ h1 {
     font-size: clamp(.98rem, 2.9vw, 1.12rem);
     line-height: 1.5;
     opacity: .78;
+}
+.oracion p.antes-mantra {
+    margin-bottom: 10px;
+    font-style: italic;
+    font-size: clamp(1rem, 3vw, 1.12rem);
+    line-height: 1.5;
+    color: var(--tinta-suave);
 }
 
 /* ---------- ¿Qué haremos? (colapsable) ---------- */

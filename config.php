@@ -15,6 +15,9 @@ $config = [
                    . "Samudra Shribhadra, Kelsang Gyatso Gloria Excelente!\n"
                    . "Sarva Sidhi Hum, por favor,\n"
                    . "concédeme todos los logros, en particular el estado de la Unión de Heruka.",
+
+    // Frase de transición entre el significado y el mantra. Vacía ('') no se muestra.
+    'antes_del_mantra' => 'Nos concentramos en el significado de esta súplica y recitamos con fe el siguiente mantra tantas veces como deseemos.',
     'dedicatoria' => 'Que por este mérito todos los seres alcancen la felicidad y sus causas, y se liberen del sufrimiento y sus causas.',
 
     // Dorso de la tarjeta del total: se ve al tocarla (no hay ningún botón que lo anuncie).
