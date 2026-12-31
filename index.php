@@ -85,10 +85,10 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <p class="destacado"><?= $e($config['destacado']) ?></p>
         <?php endif; ?>
         <blockquote class="oracion">
-            <p><?= $e($config['mantra']) ?></p>
             <?php if (($config['significado'] ?? '') !== ''): ?>
                 <p class="significado"><?= nl2br($e($config['significado'])) ?></p>
             <?php endif; ?>
+            <p class="mantra"><?= $e($config['mantra']) ?></p>
         </blockquote>
         <details class="plan">
             <summary>¿Qué haremos?</summary>

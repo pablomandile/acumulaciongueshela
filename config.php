@@ -9,7 +9,7 @@ $config = [
 
     'mantra'   => 'OM AH GURU VAJRADHARA KALPABHADRA SAMUDRA SHRIBHADRA SARVA SIDHI HUM HUM',
 
-    // Significado del mantra: se muestra debajo, más chico. Cada salto de línea se respeta.
+    // Significado del mantra: se muestra arriba del mantra, más chico. Cada salto de línea se respeta.
     // Dejalo vacío ('') para no mostrarlo.
     'significado' => "¡Oh, Guru Vajradhara, Kalpabhadra\n"
                    . "Samudra Shribhadra, Kelsang Gyatso Gloria Excelente!\n"

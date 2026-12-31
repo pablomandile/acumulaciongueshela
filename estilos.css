@@ -204,10 +204,11 @@ h1 {
     line-height: 1.45;
     color: var(--tinta);
 }
+/* El significado va arriba y el mantra debajo, separados por una línea fina. */
 .oracion p.significado {
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid var(--borde);
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borde);
     font-size: clamp(.98rem, 2.9vw, 1.12rem);
     line-height: 1.5;
     opacity: .78;
