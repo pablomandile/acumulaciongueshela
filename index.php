@@ -84,6 +84,11 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
         <?php if (($config['destacado'] ?? '') !== ''): ?>
             <p class="destacado"><?= $e($config['destacado']) ?></p>
         <?php endif; ?>
+        <?php if (($config['imagen'] ?? '') !== '' && is_file(__DIR__ . '/' . $config['imagen'])): ?>
+            <?php [$ancho, $alto] = getimagesize(__DIR__ . '/' . $config['imagen']); ?>
+            <img class="imagen-guia" src="<?= $e($config['imagen']) ?>?v=<?= filemtime(__DIR__ . '/' . $config['imagen']) ?>"
+                 alt="<?= $e($config['imagen_alt'] ?? '') ?>" width="<?= $ancho ?>" height="<?= $alto ?>" decoding="async">
+        <?php endif; ?>
         <blockquote class="oracion">
             <?php if (($config['significado'] ?? '') !== ''): ?>
                 <p class="significado"><?= nl2br($e($config['significado'])) ?></p>

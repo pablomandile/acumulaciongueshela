@@ -7,6 +7,10 @@ $config = [
     // Frase destacada que va entre el título y el mantra. Dejala vacía ('') para no mostrarla.
     'destacado' => 'La Sangha de Perú te agradece, Gueshela, estos 50 años de bondad, haciéndote una ofrenda llena de amor de 100.000 mantras ❤️',
 
+    // Imagen entre la frase destacada y el recuadro del mantra. Vacía ('') no se muestra.
+    'imagen'     => 'imagenes/gueshela.jpg',
+    'imagen_alt' => 'Gueshe Kelsang Gyatso Rinpoche sonriendo, con la cita: «Desarrollar compasión y sabiduría, y ayudar a quienes lo necesitan siempre que sea posible, es el verdadero sentido de la vida».',
+
     'mantra'   => 'OM AH GURU VAJRADHARA KALPABHADRA SAMUDRA SHRIBHADRA SARVA SIDHI HUM HUM',
 
     // Significado del mantra: se muestra arriba del mantra, más chico. Cada salto de línea se respeta.
