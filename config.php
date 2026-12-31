@@ -9,7 +9,7 @@ $config = [
 
     // Imagen entre la frase destacada y el recuadro del mantra. Vacía ('') no se muestra.
     'imagen'     => 'imagenes/gueshela.jpg',
-    'imagen_alt' => 'Gueshe Kelsang Gyatso Rinpoche sonriendo, con la cita: «Desarrollar compasión y sabiduría, y ayudar a quienes lo necesitan siempre que sea posible, es el verdadero sentido de la vida».',
+    'imagen_alt' => 'Gueshe Kelsang Gyatso Rimpoche sonriendo frente a un micrófono, con la cita: «Desarrollar compasión y sabiduría y ayudar a los necesitados cuando sea posible, es el verdadero significado de la vida».',
 
     'mantra'   => 'OM AH GURU VAJRADHARA KALPABHADRA SAMUDRA SHRIBHADRA SARVA SIDHI HUM HUM',
 
