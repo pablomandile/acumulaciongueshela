@@ -89,6 +89,14 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <img class="imagen-guia" src="<?= $e($config['imagen']) ?>?v=<?= filemtime(__DIR__ . '/' . $config['imagen']) ?>"
                  alt="<?= $e($config['imagen_alt'] ?? '') ?>" width="<?= $ancho ?>" height="<?= $alto ?>" decoding="async">
         <?php endif; ?>
+        <details class="plan">
+            <summary>¿Qué haremos?</summary>
+            <ul>
+                <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
+                <li>Deseamos convertirnos en un ser como él.</li>
+                <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
+            </ul>
+        </details>
         <blockquote class="oracion">
             <?php if (($config['significado'] ?? '') !== ''): ?>
                 <p class="significado"><?= nl2br($e($config['significado'])) ?></p>
@@ -98,14 +106,6 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <?php endif; ?>
             <p class="mantra"><?= $e($config['mantra']) ?></p>
         </blockquote>
-        <details class="plan">
-            <summary>¿Qué haremos?</summary>
-            <ul>
-                <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
-                <li>Deseamos convertirnos en un ser como él.</li>
-                <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
-            </ul>
-        </details>
     </header>
 
     <section class="tarjeta tarjeta-total volteable" id="tarjeta-total" aria-labelledby="titulo-total">
