@@ -93,7 +93,8 @@ $v = (string) max(filemtime(__DIR__ . '/estilos.css'), filemtime(__DIR__ . '/app
             <summary>¿Qué haremos?</summary>
             <ul>
                 <li>Ofreceremos a Gueshela la acumulación de la recitación de su mantra entre todos.</li>
-                <li>Deseamos convertirnos en un ser como él.</li>
+                <li>Deseamos convertirnos en un ser como él. "Sarva Sidhi" significa "todos los logros", especialmente le pedimos "el estado de la Unión de Heruka". El "estado de la unión" es la iluminación.</li>
+                <li>Mientras recitamos el mantra, nos conectamos con fe con nuestro Guía Espiritual, recordamos el significado del mantra y le rogamos por sus bendiciones, que son como un gancho compasivo. Al generar el anillo de la fe en nuestro corazón, el gancho nos llevará adonde queremos. De esta manera profundizamos nuestra conexión con nuestro Guía Espiritual.</li>
                 <li>Se puede sumar cualquier cantidad de recitaciones, no hace falta que sea un mala completo.</li>
             </ul>
         </details>
